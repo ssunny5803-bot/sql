@@ -1,0 +1,19 @@
+ create database proddb;
+ use proddb;
+ create table prod_info(
+id int not null,
+name varchar (15) not null,
+address varchar (34),
+age int,
+salary float,
+primary key (id)
+); 
+insert into prod_info values (1,"sunny","piduguralla",22,1000000);
+insert into prod_info values (2,"abhi","ongole", 20,3000000);
+insert into prod_info values (3,"bunny","kanigiri",22,150000); 
+insert into prod_info values (4, "honey","onogle",20,300000);
+select *from prod_info
+update prod_info set address="singapore" where id=1;
+select * from prod_info
+delete from prod_info where id=1;
+truncate table prod_info;
